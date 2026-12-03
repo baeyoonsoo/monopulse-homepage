@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="TECHNOLOGY | MonoPulse Co., Ltd.">TECHNOLOGY | 모노펄스(주) MonoPulse</title>
+<meta name="description" content="모노펄스(주)는 SDR·FPGA·SoC 기반 레이다 표적 모의장치(RTE)를 개발하는 레이다 기술 전문기업입니다." data-en-content="MonoPulse is a radar technology company developing SDR, FPGA and SoC-based Radar Target Emulators (RTE).">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="MonoPulse 홈" data-en-aria-label="MonoPulse Home">
+      <img class="logo-light" src="assets/img/logo_white.png" alt="MonoPulse">
+      <img class="logo-dark" src="assets/img/logo.png" alt="MonoPulse">
+    </a>
+    <nav>
+      <ul class="gnb">
+        <li><a href="technology.html" class="active">TECHNOLOGY</a>
+          <div class="sub"><a href="technology.html#core">Core Technology</a><a href="technology.html#platform" data-en="Core Platform Roadmap">Core Platform 로드맵</a></div></li>
+        <li><a href="products.html">PRODUCTS</a>
+          <div class="sub"><a href="products.html#rte-lite">RTE-Lite</a><a href="products.html#radar-lab">SDR Radar Lab</a><a href="products.html#defense" data-en="Defense RTE (In Development)">Defense RTE (개발 중)</a></div></li>
+        <li><a href="appnotes.html">APPLICATION NOTES</a>
+          <div class="sub"><a href="appnotes.html">AN001 ~ AN010</a></div></li>
+        <li><a href="company.html">COMPANY</a>
+          <div class="sub"><a href="company.html#about" data-en="About Us">회사소개</a><a href="company.html#team" data-en="CEO / Research Team">CEO / 연구진</a><a href="company.html#advisors" data-en="Advisors">자문위원</a></div></li>
+        <li><a href="contact.html">CONTACT</a>
+          <div class="sub"><a href="contact.html" data-en="Quote · Technical Inquiry">제품 견적 · 기술 문의</a><a href="contact.html#form" data-en="Demo Request">데모 요청</a></div></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="메뉴 열기" data-en-aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="bg" style="background-image:url(assets/img/hero_lab.jpg)"></div>
+  <div class="container">
+    <div class="crumb reveal">HOME &nbsp;/&nbsp; TECHNOLOGY</div>
+    <h1 class="reveal d1">TECHNOLOGY</h1>
+    <p class="reveal d2">Our Core Technology</p>
+  </div>
+</section>
+<nav class="subnav"><div class="container"><ul>
+  <li><a href="#core">Core Technology</a></li>
+  <li><a href="#platform" data-en="Core Platform Roadmap">Core Platform 로드맵</a></li>
+</ul></div></nav>
+
+<section class="sec" id="core">
+  <div class="container">
+    <p class="quote reveal" data-en="MonoPulse is a radar technology company developing <strong>SDR-based radar test equipment</strong>,<br>helping you develop your radar.">모노펄스는 <strong>SDR 기반 레이다 시험장치</strong>를 개발하는 Radar 기술 전문기업으로<br>여러분의 레이다 개발을 도와줍니다.</p>
+
+    <div class="approach" style="margin-top:90px">
+      <div class="orbit reveal zoom">
+        <svg viewBox="0 0 460 460" aria-label="MonoPulse Core Approach: SDR, FPGA, SoC, Scalable">
+          <defs><radialGradient id="og" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#eef3fc"/><stop offset="1" stop-color="#fff"/></radialGradient></defs>
+          <circle cx="230" cy="230" r="222" fill="none" stroke="#e3e8f0"/>
+          <circle cx="230" cy="230" r="170" fill="none" stroke="#c9d6ee" stroke-dasharray="4 6"/>
+          <circle cx="230" cy="230" r="118" fill="url(#og)" stroke="#0B3A8F" stroke-width="3"/>
+          <text x="230" y="222" text-anchor="middle" font-family="Raleway,sans-serif" font-weight="700" font-size="25" fill="#0B3A8F">MonoPulse</text>
+          <text x="230" y="254" text-anchor="middle" font-family="Raleway,sans-serif" font-weight="600" font-size="21" fill="#0B3A8F">Core Approach</text>
+          <g class="ring-spin">
+            <g class="node-label"><circle cx="230" cy="60" r="40" fill="#0B3A8F"/><text x="230" y="66" text-anchor="middle" font-family="Raleway,sans-serif" font-weight="700" font-size="17" fill="#fff">SDR</text></g>
+            <g class="node-label"><circle cx="400" cy="230" r="40" fill="#0B3A8F"/><text x="400" y="236" text-anchor="middle" font-family="Raleway,sans-serif" font-weight="700" font-size="17" fill="#fff">FPGA</text></g>
+            <g class="node-label"><circle cx="230" cy="400" r="40" fill="#0B3A8F"/><text x="230" y="406" text-anchor="middle" font-family="Raleway,sans-serif" font-weight="700" font-size="17" fill="#fff">SoC</text></g>
+            <g class="node-label"><circle cx="60" cy="230" r="40" fill="#2F6496"/><text x="60" y="235" text-anchor="middle" font-family="Raleway,sans-serif" font-weight="700" font-size="14" fill="#fff">Scalable</text></g>
+          </g>
+        </svg>
+      </div>
+      <div class="cap-list">
+        <div class="cap reveal from-right d1"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="24" cy="18" r="3.5"/><path d="M24 22l-8 20M24 22l8 20M18.5 36h11M15 10a12 12 0 0 0 0 16M33 10a12 12 0 0 1 0 16M10 5a19 19 0 0 0 0 26M38 5a19 19 0 0 1 0 26"/></svg><div><h3>Scalable RF Front-end</h3><p data-en="Frequency conversion / swappable RF architecture">주파수 변환 / RF 교체형 구조</p></div></div>
+        <div class="cap reveal from-right d2"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="12" width="30" height="24" rx="2"/><path d="M4 18h5M4 24h5M4 30h5M39 18h5M39 24h5M39 30h5"/><text x="24" y="28" text-anchor="middle" font-size="9" font-weight="700" fill="currentColor" stroke="none" font-family="Arial">SDR</text></svg><div><h3>SDR Architecture</h3><p data-en="Wideband I/Q sampling, flexible waveform processing">광대역 I/Q 샘플링, 유연한 파형 처리</p></div></div>
+        <div class="cap reveal from-right d3"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="11" y="11" width="26" height="26" rx="2"/><path d="M17 4v7M24 4v7M31 4v7M17 37v7M24 37v7M31 37v7M4 17h7M4 24h7M4 31h7M37 17h7M37 24h7M37 31h7"/><text x="24" y="27.5" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor" stroke="none" font-family="Arial">FPGA</text></svg><div><h3>FPGA Real-time Processing</h3><p>Delay / Doppler / RCS / Micro-doppler</p></div></div>
+        <div class="cap reveal from-right d4"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 26h7l4-12 6 22 6-26 5 20 4-8h10"/></svg><div><h3>Radar DSP &amp; Algorithms</h3><p>Multi-target / Clutter / Channel / Signature</p></div></div>
+        <div class="cap reveal from-right d5"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="8" width="38" height="26" rx="2"/><path d="M18 42h12M24 34v8"/><circle cx="24" cy="21" r="4.5"/><path d="M24 13.5v3M24 25.5v3M16.5 21h3M28.5 21h3"/></svg><div><h3>ARM &amp; Control SW</h3><p>Web GUI / Update / Licensing</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-soft" id="platform">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-label">ROADMAP</span>
+      <h2 class="sec-title">MonoPulse Core Platform</h2>
+      <p class="sec-desc" data-en="From a Pluto SDR-based PoC to an RFSoC-based product, we expand bandwidth and target count step by step.">Pluto SDR 기반 PoC에서 RFSoC 기반 제품화까지, 단계적으로 대역폭과 표적 수를 확장합니다.</p>
+    </div>
+    <div class="roadmap">
+      <div class="phase now reveal d1"><span class="dot"></span><span class="year">2026 · Current</span>
+        <div class="phase-box"><div class="tag">PHASE 1</div><h3 data-en="Pluto SDR-based PoC">Pluto SDR 기반 PoC</h3><div class="plat">RTE-Lite</div>
+          <div class="pimg"><img src="assets/img/phase1.png" alt="Phase 1 장비" data-en-alt="Phase 1 hardware"></div>
+          <dl><dt data-en="Bandwidth">대역폭</dt><dd>20–30 MHz</dd><dt data-en="Max delay">최대 지연</dt><dd>500 μs</dd><dt data-en="Delay resolution">지연 해상도</dt><dd>33.3 ns</dd><dt data-en="Targets">타겟 수</dt><dd data-en="1">1개</dd><dt data-en="Features">기능</dt><dd>Delay / Doppler / RCS</dd></dl></div></div>
+      <div class="phase reveal d2"><span class="dot"></span><span class="year">2027 · Next</span>
+        <div class="phase-box"><div class="tag">PHASE 2</div><h3 data-en="MPSoC-based Prototype">MPSoC 기반 Prototype</h3><div class="plat">Zynq MPSoC Platform</div>
+          <div class="pimg"><img src="assets/img/phase2.png" alt="Phase 2 장비" data-en-alt="Phase 2 hardware"></div>
+          <dl><dt data-en="Bandwidth">대역폭</dt><dd>50–200 MHz</dd><dt data-en="Max delay">최대 지연</dt><dd>500 μs ~ 1 ms</dd><dt data-en="Delay resolution">지연 해상도</dt><dd>5–10 ns</dd><dt data-en="Targets">타겟 수</dt><dd data-en="≤ 10">≤ 10개</dd><dt data-en="Features">기능</dt><dd data-en="Multi-target / Micro-Doppler / Dynamic scenarios">Multi-target / Micro-Doppler / 동적 시나리오</dd></dl></div></div>
+      <div class="phase reveal d3"><span class="dot"></span><span class="year">2028~ · Future</span>
+        <div class="phase-box"><div class="tag">PHASE 3</div><h3 data-en="RFSoC-based Product">RFSoC 기반 제품화</h3><div class="plat">Zynq RFSoC Platform</div>
+          <div class="pimg"><img src="assets/img/phase3.png" alt="Phase 3 장비" data-en-alt="Phase 3 hardware"></div>
+          <dl><dt data-en="Bandwidth">대역폭</dt><dd data-en="500 MHz ~ several GHz">500 MHz ~ 수 GHz</dd><dt data-en="Max delay">최대 지연</dt><dd>≥ 1 ms</dd><dt data-en="Delay resolution">지연 해상도</dt><dd data-en="≤ 1 ns">1 ns 이하</dd><dt data-en="Targets">타겟 수</dt><dd data-en="≤ 50">≤ 50개</dd><dt data-en="Features">기능</dt><dd data-en="Large-scale targets / Automated production HW">대규모 타겟 / 자동화 제품형 HW</dd></dl></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="f-info">
+        <div class="f-logo"><img src="assets/img/logo_white.png" alt="MonoPulse"></div>
+        <p data-en="<b>COMPANY</b>MonoPulse Co., Ltd. &nbsp;&nbsp; <b>CEO</b>Byungjun Jang"><b>COMPANY</b>모노펄스(주) | MonoPulse &nbsp;&nbsp; <b>CEO</b>장병준</p>
+        <p data-en="<b>ADD.</b>[Address TBD]"><b>ADD.</b>[주소 입력 예정]</p>
+        <p data-en="<b>EMAIL.</b>[Email TBD] &nbsp;|&nbsp; <b>TEL.</b>[Phone TBD]"><b>EMAIL.</b>[이메일 입력 예정] &nbsp;|&nbsp; <b>TEL.</b>[전화번호 입력 예정]</p>
+      </div>
+      <div class="f-menu">
+        <div><h4>TECHNOLOGY</h4><a href="technology.html#core">Core Technology</a><a href="technology.html#platform">Core Platform</a></div>
+        <div><h4>PRODUCTS</h4><a href="products.html#rte-lite">RTE-Lite</a><a href="products.html#radar-lab">SDR Radar Lab</a><a href="products.html#defense">Defense RTE</a></div>
+        <div><h4>SUPPORT</h4><a href="appnotes.html">Application Notes</a><a href="contact.html">Contact</a></div>
+        <div><h4>COMPANY</h4><a href="company.html#about" data-en="About Us">회사소개</a><a href="company.html#team">Core Team</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright © 2026 MonoPulse Co., Ltd. All rights reserved.</span>
+      <span>Software-defined RADAR Target Emulator</span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" aria-label="맨 위로" data-en-aria-label="Back to top">↑</button>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
