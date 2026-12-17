@@ -416,3 +416,4 @@ table.spec tbody tr:hover td,table.spec tbody tr:hover th{background:#eef3fc}
   .person .photo{aspect-ratio:auto;min-height:160px}
   .person .meta{padding:18px 18px 20px}
 }
+.btn:disabled{opacity:.6;cursor:wait}

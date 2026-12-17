@@ -117,13 +117,45 @@
     });
   }
 
-  // 문의 양식 (초안: 실제 전송은 공개 시 Formspree 등으로 연결)
+  // 문의 양식: FormSubmit(https://formsubmit.co)으로 아래 주소에 메일 전송
+  //   받는 주소를 바꾸면 그 주소로 처음 온 활성화 메일의 버튼을 한 번 눌러야 함
+  const FORM_TO = 'ysbae@monopulse.co.kr';
   const form = document.querySelector('#contactForm');
   if (form) {
-    form.addEventListener('submit', (e) => {
+    const TYPES = { quote: '제품 견적', tech: '기술 문의', demo: '데모 요청', etc: '기타' };
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
       if (!form.reportValidity()) return;
-      form.closest('.form').classList.add('sent');
+      if (form.querySelector('[name=_honey]').value) return;   // 스팸 봇
+      const btn = form.querySelector('button[type=submit]');
+      const en = document.documentElement.lang === 'en';
+      const v = (n) => (form.elements[n] && form.elements[n].value || '').trim();
+      const type = TYPES[v('type')] || v('type');
+      const data = {
+        '문의 유형': type, '이름': v('name'), '소속': v('organization'),
+        '이메일': v('email'), '전화번호': v('phone'), '관심 제품': v('product'),
+        '제목': v('subject'), '내용': v('message'),
+        email: v('email'),
+        _subject: `[홈페이지 문의/${type}] ${v('subject')}`,
+        _template: 'table'
+      };
+      btn.disabled = true;
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/' + FORM_TO, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(data)
+        });
+        const out = await res.json().catch(() => ({}));
+        if (!res.ok || String(out.success) === 'false') throw new Error(out.message || res.status);
+        form.closest('.form').classList.add('sent');
+      } catch (err) {
+        alert(en
+          ? 'Sorry, your inquiry could not be sent. Please email us at ' + FORM_TO + '.'
+          : '문의 전송에 실패했습니다. ' + FORM_TO + ' 로 메일 주시면 확인하겠습니다.');
+      } finally {
+        btn.disabled = false;
+      }
     });
   }
 })();
